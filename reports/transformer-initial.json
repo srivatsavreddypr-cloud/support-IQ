@@ -1,0 +1,58 @@
+{
+  "name": "Transformer \u00b7 8 epochs",
+  "family": "Deep learning",
+  "status": "trained",
+  "representation": "prajjwal1/bert-tiny",
+  "validation_macro_f1": 0.585891341986031,
+  "accuracy": 0.6165584415584415,
+  "macro_f1": 0.5719517638881464,
+  "training_seconds": 50.356527292000465,
+  "latency_p50_ms": 0.6216875003701716,
+  "latency_p95_ms": 0.7317999993574631,
+  "test_samples": 3080,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 4.259243459815523,
+      "validation_macro_f1": 0.14594009533555924
+    },
+    {
+      "epoch": 2,
+      "loss": 3.9334318504865426,
+      "validation_macro_f1": 0.2731484648604432
+    },
+    {
+      "epoch": 3,
+      "loss": 3.557571015984889,
+      "validation_macro_f1": 0.33797941530233727
+    },
+    {
+      "epoch": 4,
+      "loss": 3.207217400767414,
+      "validation_macro_f1": 0.4319886517972613
+    },
+    {
+      "epoch": 5,
+      "loss": 2.9045199455018063,
+      "validation_macro_f1": 0.4838979086891931
+    },
+    {
+      "epoch": 6,
+      "loss": 2.6300735758595257,
+      "validation_macro_f1": 0.5123866017916773
+    },
+    {
+      "epoch": 7,
+      "loss": 2.3997451603650095,
+      "validation_macro_f1": 0.5502034937157623
+    },
+    {
+      "epoch": 8,
+      "loss": 2.190708038816414,
+      "validation_macro_f1": 0.585891341986031
+    }
+  ],
+  "seed": 42,
+  "device": "cpu",
+  "note": "Initial underfit run; extended training planned based on rising validation learning curve, not test selection."
+}

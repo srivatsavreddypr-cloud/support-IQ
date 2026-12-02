@@ -1,0 +1,96 @@
+{
+  "name": "MLP-DISTILLED",
+  "family": "Deep learning",
+  "status": "trained",
+  "architecture": "mlp",
+  "representation": "Learned token embeddings",
+  "seed": 42,
+  "device": "cpu",
+  "epochs": 15,
+  "validation_macro_f1": 0.8338169219261204,
+  "accuracy": 0.8425324675324676,
+  "macro_f1": 0.8429945486430059,
+  "latency_p50_ms": 0.03104150027866126,
+  "latency_p95_ms": 0.03314579944344587,
+  "training_seconds": 3.8710957910006982,
+  "parameters": 232589,
+  "test_samples": 3080,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 3.9367180267969766,
+      "validation_macro_f1": 0.24454093064995064
+    },
+    {
+      "epoch": 2,
+      "loss": 2.780499908659193,
+      "validation_macro_f1": 0.48450478228342697
+    },
+    {
+      "epoch": 3,
+      "loss": 2.027029941006312,
+      "validation_macro_f1": 0.5841864934766267
+    },
+    {
+      "epoch": 4,
+      "loss": 1.7088320217435322,
+      "validation_macro_f1": 0.6450414686161973
+    },
+    {
+      "epoch": 5,
+      "loss": 1.5014187911200145,
+      "validation_macro_f1": 0.6945476582897984
+    },
+    {
+      "epoch": 6,
+      "loss": 1.3825198998526922,
+      "validation_macro_f1": 0.7216691425912461
+    },
+    {
+      "epoch": 7,
+      "loss": 1.2626970594837552,
+      "validation_macro_f1": 0.7583228318540284
+    },
+    {
+      "epoch": 8,
+      "loss": 1.1725340537608615,
+      "validation_macro_f1": 0.7600701339939574
+    },
+    {
+      "epoch": 9,
+      "loss": 1.1119618482059903,
+      "validation_macro_f1": 0.7801281931344445
+    },
+    {
+      "epoch": 10,
+      "loss": 1.0527617945557548,
+      "validation_macro_f1": 0.7989950137671904
+    },
+    {
+      "epoch": 11,
+      "loss": 1.0054372437889614,
+      "validation_macro_f1": 0.80451721173293
+    },
+    {
+      "epoch": 12,
+      "loss": 0.9580484955083757,
+      "validation_macro_f1": 0.8090075801756932
+    },
+    {
+      "epoch": 13,
+      "loss": 0.9157089988390604,
+      "validation_macro_f1": 0.827560918519809
+    },
+    {
+      "epoch": 14,
+      "loss": 0.889377846131249,
+      "validation_macro_f1": 0.8291028698289071
+    },
+    {
+      "epoch": 15,
+      "loss": 0.877679293117826,
+      "validation_macro_f1": 0.8338169219261204
+    }
+  ],
+  "distillation_teacher": "artifacts/textcnn.pt"
+}

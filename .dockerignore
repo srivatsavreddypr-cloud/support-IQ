@@ -1,0 +1,10 @@
+.venv
+.git
+frontend/node_modules
+var
+.cache
+data/banking77
+artifacts/generator
+artifacts/retrieval
+artifacts/transformer*
+artifacts/*.pt

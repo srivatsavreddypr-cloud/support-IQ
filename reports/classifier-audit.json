@@ -1,0 +1,43 @@
+{
+  "kind": "Post-selection audit",
+  "cv_folds": 3,
+  "cv_macro_f1": [
+    0.8598344228075889,
+    0.8698431564843191,
+    0.8697802282223593
+  ],
+  "cv_mean": 0.8664859358380891,
+  "learning_curve": [
+    {
+      "train_size": 1333,
+      "training_macro_f1": 0.9995604944067088,
+      "validation_macro_f1": 0.7033074605708555
+    },
+    {
+      "train_size": 2667,
+      "training_macro_f1": 0.9990503721834972,
+      "validation_macro_f1": 0.7909432086978372
+    },
+    {
+      "train_size": 4667,
+      "training_macro_f1": 0.9985818838054396,
+      "validation_macro_f1": 0.8429987931132882
+    },
+    {
+      "train_size": 6668,
+      "training_macro_f1": 0.9977943616598391,
+      "validation_macro_f1": 0.8665005946614225
+    }
+  ],
+  "test_bootstrap": {
+    "iterations": 300,
+    "macro_f1_95_percentile_interval": [
+      0.8679474714197346,
+      0.8899778211320768
+    ]
+  },
+  "limitations": [
+    "Post-selection CV is descriptive, not nested cross-validation.",
+    "Bootstrap resamples test queries; it does not measure training-seed variability."
+  ]
+}

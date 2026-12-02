@@ -1,0 +1,17 @@
+services:
+  supportiq:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      SUPPORTIQ_GENERATOR: extractive
+      SUPPORTIQ_DB: /app/var/supportiq.sqlite
+    volumes:
+      - supportiq-data:/app/var
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+volumes:
+  supportiq-data:

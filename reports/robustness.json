@@ -1,0 +1,30 @@
+{
+  "kind": "Fixed perturbation audit",
+  "model": "Linear SVM",
+  "results": {
+    "original": {
+      "macro_f1": 0.8798770453959368,
+      "accuracy": 0.8792207792207792,
+      "coverage": 0.9532467532467532,
+      "accepted_accuracy": 0.9063351498637602
+    },
+    "uppercase": {
+      "macro_f1": 0.8798770453959368,
+      "accuracy": 0.8792207792207792,
+      "coverage": 0.9532467532467532,
+      "accepted_accuracy": 0.9063351498637602
+    },
+    "polite_prefix": {
+      "macro_f1": 0.8510289460830895,
+      "accuracy": 0.8457792207792207,
+      "coverage": 0.8737012987012988,
+      "accepted_accuracy": 0.9082125603864735
+    },
+    "truncated": {
+      "macro_f1": 0.5019587931682136,
+      "accuracy": 0.4941558441558442,
+      "coverage": 0.7071428571428572,
+      "accepted_accuracy": 0.6267217630853994
+    }
+  }
+}

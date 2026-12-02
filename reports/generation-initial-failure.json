@@ -1,0 +1,322 @@
+{
+  "kind": "Local generation smoke check",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "independent_benchmark": false,
+  "results": [
+    {
+      "query": "I was charged twice by the same merchant",
+      "prediction": {
+        "intent": "transaction_charged_twice",
+        "confidence": 0.8779,
+        "accepted": true,
+        "threshold": 0.30000000000000004,
+        "model": "Linear SVM \u00b7 sigmoid calibrated",
+        "alternatives": [
+          {
+            "intent": "transaction_charged_twice",
+            "confidence": 0.8779
+          },
+          {
+            "intent": "declined_transfer",
+            "confidence": 0.0086
+          },
+          {
+            "intent": "Refund_not_showing_up",
+            "confidence": 0.0075
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "id": "KB-004",
+          "slug": "duplicate",
+          "title": "Duplicate card charges",
+          "category": "Payments",
+          "intents": [
+            "transaction_charged_twice"
+          ],
+          "content": "For two charges from the same merchant, distinguish pending authorizations from completed transactions. A pending authorization can disappear without becoming a charge. If both transactions are completed, collect the dates and merchant reference and raise a duplicate-charge dispute. Do not guarantee reversal.",
+          "questions": [
+            "Are both charges completed or is one pending?"
+          ],
+          "version": "1.0",
+          "source": "Fictional Northstar service handbook",
+          "updated_at": "2026-11-06",
+          "status": "published",
+          "score": 0.03279,
+          "lexical_score": 8.518,
+          "similarity": 0.6895
+        },
+        {
+          "id": "KB-003",
+          "slug": "refunds",
+          "title": "A refund has not appeared",
+          "category": "Payments",
+          "intents": [
+            "Refund_not_showing_up",
+            "request_refund"
+          ],
+          "content": "A merchant refund in the fictional Northstar service may take up to five business days after the merchant confirms processing. Ask for the processing date and merchant reference. If five business days have passed, create a refund investigation. A refund request is not confirmation that a refund was processed.",
+          "questions": [
+            "When did the merchant confirm the refund?"
+          ],
+          "version": "1.0",
+          "source": "Fictional Northstar service handbook",
+          "updated_at": "2026-11-06",
+          "status": "published",
+          "score": 0.032,
+          "lexical_score": 2.1908,
+          "similarity": 0.2659
+        },
+        {
+          "id": "KB-002",
+          "slug": "card-declined",
+          "title": "Diagnosing a declined card payment",
+          "category": "Cards",
+          "intents": [
+            "declined_card_payment",
+            "card_not_working",
+            "contactless_not_working"
+          ],
+          "content": "For a declined card payment, check whether the card is frozen, expired, or subject to a spending limit. Check the available balance and whether the merchant accepts the card type. Ask whether chip-and-PIN works if only contactless payments fail. Do not request the full card number, PIN, or security code.",
+          "questions": [
+            "Does this affect all merchants or just one?"
+          ],
+          "version": "1.0",
+          "source": "Fictional Northstar service handbook",
+          "updated_at": "2026-11-06",
+          "status": "published",
+          "score": 0.03008,
+          "lexical_score": 1.2598,
+          "similarity": 0.2388
+        },
+        {
+          "id": "KB-011",
+          "slug": "fees",
+          "title": "Understanding transfer and exchange fees",
+          "category": "Pricing",
+          "intents": [
+            "transfer_fee_charged",
+            "exchange_charge",
+            "card_payment_fee_charged"
+          ],
+          "content": "Fee amounts depend on the transaction details and the fictional service plan. Retrieve the applicable fee schedule before quoting a number. The sample handbook does not contain numeric fee schedules, so explain that an exact fee cannot be verified here and refer the customer to their transaction breakdown.",
+          "questions": [
+            "Which transaction shows the fee?"
+          ],
+          "version": "1.0",
+          "source": "Fictional Northstar service handbook",
+          "updated_at": "2026-11-06",
+          "status": "published",
+          "score": 0.03151,
+          "lexical_score": 2.3356,
+          "similarity": 0.247
+        }
+      ],
+      "answer": "The charges were made by the same merchant twice.",
+      "citations": [
+        "KB-004",
+        "KB-003",
+        "KB-002",
+        "KB-011"
+      ],
+      "route": "generate",
+      "trace": [
+        {
+          "node": "classify",
+          "label": "Intent classification",
+          "detail": "Linear SVM \u00b7 sigmoid calibrated",
+          "ms": 1.63
+        },
+        {
+          "node": "retrieve",
+          "label": "Retrieve evidence",
+          "detail": "BM25 + dense + cross-encoder",
+          "ms": 20.34
+        },
+        {
+          "node": "route",
+          "label": "Confidence gate",
+          "detail": "generate",
+          "ms": 0
+        },
+        {
+          "node": "generate",
+          "label": "Compose response",
+          "detail": "transformers",
+          "ms": 5613.56
+        },
+        {
+          "node": "verify",
+          "label": "Check citation references",
+          "detail": "Valid document IDs; semantic support requires evaluation",
+          "ms": 0
+        }
+      ],
+      "generator": "transformers",
+      "status": "needs_review",
+      "attempts": 1,
+      "retrieval_mode": "BM25 + dense + cross-encoder",
+      "elapsed_seconds": 5.638889833000576
+    },
+    {
+      "query": "My transfer says complete but the recipient has not received it",
+      "prediction": {
+        "intent": "transfer_not_received_by_recipient",
+        "confidence": 0.7327,
+        "accepted": true,
+        "threshold": 0.30000000000000004,
+        "model": "Linear SVM \u00b7 sigmoid calibrated",
+        "alternatives": [
+          {
+            "intent": "transfer_not_received_by_recipient",
+            "confidence": 0.7327
+          },
+          {
+            "intent": "pending_transfer",
+            "confidence": 0.0828
+          },
+          {
+            "intent": "declined_transfer",
+            "confidence": 0.0741
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "id": "KB-001",
+          "slug": "transfers",
+          "title": "Transfer marked complete, recipient waiting",
+          "category": "Transfers",
+          "intents": [
+            "transfer_not_received_by_recipient",
+            "pending_transfer",
+            "transfer_timing"
+          ],
+          "content": "For a completed transfer that the recipient has not received, first confirm the recipient details and transfer reference. In the fictional Northstar service, local transfers can take up to two business days. If the recipient still has no funds after that window, open a transfer trace with the reference. Never promise that a transfer has arrived based only on its status.",
+          "questions": [
+            "Was this a local or international transfer?",
+            "How many business days have passed?"
+          ],
+          "version": "1.0",
+          "source": "Fictional Northstar service handbook",
+          "updated_at": "2026-11-06",
+          "status": "published",
+          "score": 0.03279,
+          "lexical_score": 11.4943,
+          "similarity": 0.5485
+        },
+        {
+          "id": "KB-006",
+          "slug": "cash",
+          "title": "Cash withdrawal amount or status",
+          "category": "Cash",
+          "intents": [
+            "wrong_amount_of_cash_received",
+            "pending_cash_withdrawal",
+            "cash_withdrawal_not_recognised"
+          ],
+          "content": "When an ATM dispenses the wrong amount, record the ATM location, time, requested amount, and received amount. Do not request a PIN. If the withdrawal is pending, monitor the status; if it completes incorrectly, open an ATM investigation. Unrecognized withdrawals should be reported through secure support.",
+          "questions": [
+            "Did the ATM dispense any cash?"
+          ],
+          "version": "1.0",
+          "source": "Fictional Northstar service handbook",
+          "updated_at": "2026-11-06",
+          "status": "published",
+          "score": 0.02996,
+          "lexical_score": 2.3233,
+          "similarity": 0.1933
+        },
+        {
+          "id": "KB-003",
+          "slug": "refunds",
+          "title": "A refund has not appeared",
+          "category": "Payments",
+          "intents": [
+            "Refund_not_showing_up",
+            "request_refund"
+          ],
+          "content": "A merchant refund in the fictional Northstar service may take up to five business days after the merchant confirms processing. Ask for the processing date and merchant reference. If five business days have passed, create a refund investigation. A refund request is not confirmation that a refund was processed.",
+          "questions": [
+            "When did the merchant confirm the refund?"
+          ],
+          "version": "1.0",
+          "source": "Fictional Northstar service handbook",
+          "updated_at": "2026-11-06",
+          "status": "published",
+          "score": 0.01562,
+          "lexical_score": 0.0,
+          "similarity": 0.3148
+        },
+        {
+          "id": "KB-007",
+          "slug": "topup",
+          "title": "Card top-up failed or pending",
+          "category": "Funding",
+          "intents": [
+            "top_up_failed",
+            "pending_top_up",
+            "top_up_reverted"
+          ],
+          "content": "If a card top-up fails, check issuer approval and the displayed error. A pending top-up is not a completed deposit. Avoid repeated attempts while an earlier attempt is pending. A reverted top-up returns through the original payment route; contact support with the reference if its status remains unclear.",
+          "questions": [
+            "Is the top-up failed, pending, or reverted?"
+          ],
+          "version": "1.0",
+          "source": "Fictional Northstar service handbook",
+          "updated_at": "2026-11-06",
+          "status": "published",
+          "score": 0.01587,
+          "lexical_score": 0.0,
+          "similarity": 0.317
+        }
+      ],
+      "answer": "The recipient has not received the transfer because the transfer reference does not exist.",
+      "citations": [
+        "KB-001",
+        "KB-006",
+        "KB-003",
+        "KB-007"
+      ],
+      "route": "generate",
+      "trace": [
+        {
+          "node": "classify",
+          "label": "Intent classification",
+          "detail": "Linear SVM \u00b7 sigmoid calibrated",
+          "ms": 1.84
+        },
+        {
+          "node": "retrieve",
+          "label": "Retrieve evidence",
+          "detail": "BM25 + dense + cross-encoder",
+          "ms": 15.8
+        },
+        {
+          "node": "route",
+          "label": "Confidence gate",
+          "detail": "generate",
+          "ms": 0
+        },
+        {
+          "node": "generate",
+          "label": "Compose response",
+          "detail": "transformers",
+          "ms": 6656.07
+        },
+        {
+          "node": "verify",
+          "label": "Check citation references",
+          "detail": "Valid document IDs; semantic support requires evaluation",
+          "ms": 0
+        }
+      ],
+      "generator": "transformers",
+      "status": "answered",
+      "attempts": 1,
+      "retrieval_mode": "BM25 + dense + cross-encoder",
+      "elapsed_seconds": 6.6756192080010806
+    }
+  ]
+}

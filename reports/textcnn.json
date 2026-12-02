@@ -1,0 +1,81 @@
+{
+  "name": "TEXTCNN",
+  "family": "Deep learning",
+  "status": "trained",
+  "architecture": "textcnn",
+  "representation": "Learned token embeddings",
+  "seed": 42,
+  "device": "cpu",
+  "epochs": 12,
+  "validation_macro_f1": 0.840228172081012,
+  "accuracy": 0.8487012987012987,
+  "macro_f1": 0.8494525461526635,
+  "latency_p50_ms": 0.16300000015689875,
+  "latency_p95_ms": 0.20434340030988093,
+  "training_seconds": 113.9047607499997,
+  "parameters": 395693,
+  "test_samples": 3080,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 3.807961511233496,
+      "validation_macro_f1": 0.3233880596989011
+    },
+    {
+      "epoch": 2,
+      "loss": 2.3610495243753706,
+      "validation_macro_f1": 0.5922194391803067
+    },
+    {
+      "epoch": 3,
+      "loss": 1.7232619788911607,
+      "validation_macro_f1": 0.7042336405110307
+    },
+    {
+      "epoch": 4,
+      "loss": 1.423787584380498,
+      "validation_macro_f1": 0.7494935525587348
+    },
+    {
+      "epoch": 5,
+      "loss": 1.2015634543365903,
+      "validation_macro_f1": 0.7843848668689506
+    },
+    {
+      "epoch": 6,
+      "loss": 1.0790497372074732,
+      "validation_macro_f1": 0.7991783134856763
+    },
+    {
+      "epoch": 7,
+      "loss": 0.9814457373013572,
+      "validation_macro_f1": 0.8085207843097637
+    },
+    {
+      "epoch": 8,
+      "loss": 0.9025060960224697,
+      "validation_macro_f1": 0.8220217302841898
+    },
+    {
+      "epoch": 9,
+      "loss": 0.8540055132101453,
+      "validation_macro_f1": 0.8375948720150264
+    },
+    {
+      "epoch": 10,
+      "loss": 0.8062223905608767,
+      "validation_macro_f1": 0.8241064752266003
+    },
+    {
+      "epoch": 11,
+      "loss": 0.7819488824359955,
+      "validation_macro_f1": 0.8369632009707809
+    },
+    {
+      "epoch": 12,
+      "loss": 0.7453932525619628,
+      "validation_macro_f1": 0.840228172081012
+    }
+  ],
+  "distillation_teacher": null
+}

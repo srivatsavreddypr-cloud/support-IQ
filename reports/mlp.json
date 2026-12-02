@@ -1,0 +1,96 @@
+{
+  "name": "MLP",
+  "family": "Deep learning",
+  "status": "trained",
+  "architecture": "mlp",
+  "representation": "Learned token embeddings",
+  "seed": 42,
+  "device": "cpu",
+  "epochs": 15,
+  "validation_macro_f1": 0.8356869785787027,
+  "accuracy": 0.8405844155844155,
+  "macro_f1": 0.8408789197254349,
+  "latency_p50_ms": 0.0321454999721027,
+  "latency_p95_ms": 0.03798330012614314,
+  "training_seconds": 5.552111416999651,
+  "parameters": 232589,
+  "test_samples": 3080,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 4.10291998726981,
+      "validation_macro_f1": 0.21989797721384682
+    },
+    {
+      "epoch": 2,
+      "loss": 3.0091747613180253,
+      "validation_macro_f1": 0.486547456181281
+    },
+    {
+      "epoch": 3,
+      "loss": 2.3106150920428927,
+      "validation_macro_f1": 0.5862780615563825
+    },
+    {
+      "epoch": 4,
+      "loss": 1.981547769099947,
+      "validation_macro_f1": 0.6496413099184617
+    },
+    {
+      "epoch": 5,
+      "loss": 1.7824962858169797,
+      "validation_macro_f1": 0.6939040011807974
+    },
+    {
+      "epoch": 6,
+      "loss": 1.646436473679921,
+      "validation_macro_f1": 0.7279815581729632
+    },
+    {
+      "epoch": 7,
+      "loss": 1.5450284868951827,
+      "validation_macro_f1": 0.7535175370941466
+    },
+    {
+      "epoch": 8,
+      "loss": 1.4740356159588648,
+      "validation_macro_f1": 0.7658553551721707
+    },
+    {
+      "epoch": 9,
+      "loss": 1.3890059632914407,
+      "validation_macro_f1": 0.7841871763431931
+    },
+    {
+      "epoch": 10,
+      "loss": 1.3548883284841264,
+      "validation_macro_f1": 0.7943372857454167
+    },
+    {
+      "epoch": 11,
+      "loss": 1.2873190324457864,
+      "validation_macro_f1": 0.8006222868438392
+    },
+    {
+      "epoch": 12,
+      "loss": 1.2464542015204354,
+      "validation_macro_f1": 0.8087495248235883
+    },
+    {
+      "epoch": 13,
+      "loss": 1.2024951421079182,
+      "validation_macro_f1": 0.8110341650868255
+    },
+    {
+      "epoch": 14,
+      "loss": 1.191732892441371,
+      "validation_macro_f1": 0.8201858429095537
+    },
+    {
+      "epoch": 15,
+      "loss": 1.1399642669019245,
+      "validation_macro_f1": 0.8356869785787027
+    }
+  ],
+  "distillation_teacher": null
+}

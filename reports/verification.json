@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-06",
+  "tests_passed": 16,
+  "frontend_typecheck": "passed",
+  "frontend_build": "passed",
+  "browser_checks": [
+    "dashboard",
+    "live query",
+    "source citation",
+    "model filtering"
+  ],
+  "docker": "not tested: daemon unavailable",
+  "local_generator": "Qwen2.5-0.5B-Instruct, evidence-constrained decoding; two successful smoke cases",
+  "limitations": [
+    "No independent answer-quality benchmark",
+    "No load test",
+    "LoRA entrypoints not trained"
+  ]
+}

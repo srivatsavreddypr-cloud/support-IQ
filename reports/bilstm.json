@@ -1,0 +1,81 @@
+{
+  "name": "BILSTM",
+  "family": "Deep learning",
+  "status": "trained",
+  "architecture": "bilstm",
+  "representation": "Learned token embeddings",
+  "seed": 42,
+  "device": "cpu",
+  "epochs": 12,
+  "validation_macro_f1": 0.8426457356423621,
+  "accuracy": 0.8451298701298702,
+  "macro_f1": 0.8452509962936309,
+  "latency_p50_ms": 0.28239550010766834,
+  "latency_p95_ms": 0.42693895074989996,
+  "training_seconds": 52.81717504199969,
+  "parameters": 394062,
+  "test_samples": 3080,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 3.703638479823158,
+      "validation_macro_f1": 0.297525126718458
+    },
+    {
+      "epoch": 2,
+      "loss": 2.30838860405816,
+      "validation_macro_f1": 0.5406734278873282
+    },
+    {
+      "epoch": 3,
+      "loss": 1.7886738540634277,
+      "validation_macro_f1": 0.6782432913990205
+    },
+    {
+      "epoch": 4,
+      "loss": 1.521985914025988,
+      "validation_macro_f1": 0.7360915392613853
+    },
+    {
+      "epoch": 5,
+      "loss": 1.3446610541570754,
+      "validation_macro_f1": 0.7727929503810997
+    },
+    {
+      "epoch": 6,
+      "loss": 1.2133009206681025,
+      "validation_macro_f1": 0.7900673478500918
+    },
+    {
+      "epoch": 7,
+      "loss": 1.1051462533928098,
+      "validation_macro_f1": 0.8001554144677018
+    },
+    {
+      "epoch": 8,
+      "loss": 1.0315631665880718,
+      "validation_macro_f1": 0.8132339393568854
+    },
+    {
+      "epoch": 9,
+      "loss": 0.9604303936163584,
+      "validation_macro_f1": 0.8203182330648096
+    },
+    {
+      "epoch": 10,
+      "loss": 0.9175505827343653,
+      "validation_macro_f1": 0.8268006685373108
+    },
+    {
+      "epoch": 11,
+      "loss": 0.8712351355287764,
+      "validation_macro_f1": 0.8377683080489337
+    },
+    {
+      "epoch": 12,
+      "loss": 0.8375849288607401,
+      "validation_macro_f1": 0.8426457356423621
+    }
+  ],
+  "distillation_teacher": null
+}
